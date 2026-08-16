@@ -3,32 +3,38 @@ import Header from "../header";
 const groups = [
   {
     name: "ALGAJAD",
-    price: "Hind kuni 75€/kuus",
+    price: "3x nädalas 75€",
     schedule: [
-      "Esmaspäev 15:00 - 16:30",
-      "Kolmapäev 15:00 - 16:30",
-      "Reede 15:00 - 16:30",
+      "Esmaspäev 15:00-16:30",
+      "Kolmapäev 15:00-16:30",
+      "Reede 15:00-16:30",
     ],
     coaches: ["Merit Tarkus"]
   },
   {
-    name: "EDASIJÕUDNUD 1",
-    price: "Kuni 85€/kuus",
+    name: "EDASIJÕUDNUD",
+    price: "3x nädalas 75€",
     schedule: [
-      "Tööpäeviti kell 16:30",
+      "Esmaspäev 16:30-18:00",
+      "Kolmapäev 16:30-18:00",
+      "Reede 16:30-18:00",
     ],
-    coaches: ["Vladimir Stepanjan", "Valentyn Kopylov"]
+    coaches: ["Artemi Larionov"]
   },
   {
-    name: "EDASIJÕUDNUD 2",
-    price: "Kuni 85€/kuus",
-    schedule: ["Tööpäeviti kell 16:30"],
-    coaches: ["Artemi Larionov"]
+    name: "EDASIJÕUDNUD ALGAJAD",
+    price: "3x nädalas 75€",
+    schedule: [
+      "Esmaspäev 15:00-16:30",
+      "Kolmapäev 15:00-16:30",
+      "Reede 15:00-16:30",
+    ],
+    coaches: ["Valentyn Kopylov"]
 
   },
   {
     name: "ELITE ATHLETES",
-    price: "100€/kuu",
+    price: "100€ kuus (5x nädalas)",
     schedule: [
       "Esmaspäev 18:00",
       "Teisipäev 18:30 (Sõjakooli 3)",
@@ -40,26 +46,26 @@ const groups = [
   },
   {
     name: "MINI JUDO (4-5 aastased)",
-    price: "Kuni 65€/kuus",
+    price: "1x nädalas 45€, 2x nädalas 65€",
     schedule: ["Teisipäev 18:00 - 19:00", "Neljapäev 18:00 - 19:00"],
     coaches: ["Julia Õismaa"]
   },
   {
     name: "MINI-JUDO (5-6 aastased)",
-    price: "Kuni 65€/kuus",
+    price: "1x nädalas 45€, 2x nädalas 65€",
     schedule: ["Teisipäev 18:00-19:00", "Neljapäev 18:00-19:00"],
     coaches: ["Artemi Larionov"]
   },
   {
     name: "MINI-JUDO",
-    price: "Kuni 65€/kuus",
+    price: "1x nädalas 45€, 2x nädalas 65€",
     schedule: ["Teisipäev 17:00-18:00", "Neljapäev 17:00-18:00"],
     coaches: ["Artemi Larionov"]
   },
   {
     name: "SEMI-PRO",
-    price: "Kuni 75€/kuus",
-    schedule: ["Esmaspäev 15:00-16:30, Teisipäev 15:00-16:30", "Kolmapäev 15:00-16:30"],
+    price: "85€ kuus (5x nädalas)",
+    schedule: ["Tööpäeviti 16:30-18:00"],
     coaches: ["Valentyn Kopylov"]
   },
 ];
