@@ -63,10 +63,37 @@ const groups = [
     coaches: ["Artemi Larionov"]
   },
   {
+    name: "MUINASJUTU LASTEAED",
+    price: "1x nädalas 35€, 2x nädalas 50€",
+    schedule: [
+      "Esmaspäev 15:45-16:45",
+      "Kolmapäev 15:15-16:15",
+    ],
+    coaches: [
+      "Darja Mihhailova"
+    ]
+  },
+  {
+    name: "PIRITA KOSE LASTEAED",
+    price: "1x nädala 35€",
+    schedule: [
+      "Kolmapäev 16:15-17:00"
+    ],
+    coaches: [
+      "Eduard Avetjan"
+    ]
+  },
+  {
     name: "SEMI-PRO",
     price: "85€ kuus (5x nädalas)",
     schedule: ["Tööpäeviti 16:30-18:00"],
     coaches: ["Valentyn Kopylov"]
+  },
+  {
+    name: "TÄISKASVANUD ALGAJAD",
+    price: "1x nädalas 40€, 2x nädalas 65€",
+    schedule: ["Teisipäev 19:15-20:15", "Neljapäev 19:15-20:15"],
+    coaches: ["Artemi Larionov"]
   },
 ];
 
