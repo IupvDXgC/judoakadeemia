@@ -9,7 +9,17 @@ const groups = [
       "Kolmapäev 15:00-16:30",
       "Reede 15:00-16:30",
     ],
-    coaches: ["Merit Tarkus"]
+    coaches: ["Artemi Larionov"]
+  },
+  {
+    name: "EDASIJÕUDNUD ALGAJAD",
+    price: "3x nädalas 75€",
+    schedule: [
+      "Esmaspäev 15:00-16:30",
+      "Kolmapäev 15:00-16:30",
+      "Reede 15:00-16:30",
+    ],
+    coaches: ["Valentyn Kopylov"]
   },
   {
     name: "EDASIJÕUDNUD",
@@ -22,32 +32,51 @@ const groups = [
     coaches: ["Artemi Larionov"]
   },
   {
-    name: "EDASIJÕUDNUD ALGAJAD",
-    price: "3x nädalas 75€",
+    name: "SEMI-PRO",
+    price: "85€ kuus (5x nädalas)",
     schedule: [
-      "Esmaspäev 15:00-16:30",
-      "Kolmapäev 15:00-16:30",
-      "Reede 15:00-16:30",
+      "Esmaspäev 16:30-18:00",
+      "Teisipäev 16:30-18:00",
+      "Kolmapäev 16:30-18:00",
+      "Neljapäev 16:30-18:00",
+      "Reede 16:30-18:00",
     ],
     coaches: ["Valentyn Kopylov"]
-
   },
   {
     name: "ELITE ATHLETES",
     price: "100€ kuus (5x nädalas)",
     schedule: [
-      "Esmaspäev 18:00",
-      "Teisipäev 18:30 (Sõjakooli 3)",
-      "Kolmapäev 18:00",
-      "Neljapäev 18:30 (Sõjakooli 3)",
-      "Reede 18:00",
+      "Esmaspäev 18:00-20:00",
+      "Teisipäev 19:00-20:30 (Sõjakooli 3)",
+      "Kolmapäev 18:00-20:00",
+      "Neljapäev 18:30-20:00 (Sõjakooli 3)",
+      "Reede 18:00-20:00",
     ],
     coaches: ["Vladimir Stepanjan"]
   },
   {
+    name: "ELITE ATHLETES 2",
+    price: "100€ kuus (5x nädalas)",
+    schedule: [
+      "Esmaspäev 18:00-20:00",
+      "Teisipäev 19:00-20:30 (Sõjakooli 3)",
+      "Kolmapäev 18:00-20:00",
+      "Reede 18:00-20:00",
+      "Laupäev 11:00-13:00",
+    ],
+    coaches: ["Julia Õismaa"]
+  },
+  {
+    name: "MINI-JUDO",
+    price: "1x nädalas 45€, 2x nädalas 65€",
+    schedule: ["Teisipäev 17:00-18:00", "Neljapäev 17:00-18:00"],
+    coaches: ["Artemi Larionov"]
+  },
+  {
     name: "MINI JUDO (4-5 aastased)",
     price: "1x nädalas 45€, 2x nädalas 65€",
-    schedule: ["Teisipäev 18:00 - 19:00", "Neljapäev 18:00 - 19:00"],
+    schedule: ["Teisipäev 18:00-19:00", "Neljapäev 18:00-19:00"],
     coaches: ["Julia Õismaa"]
   },
   {
@@ -57,17 +86,11 @@ const groups = [
     coaches: ["Artemi Larionov"]
   },
   {
-    name: "MINI-JUDO",
-    price: "1x nädalas 45€, 2x nädalas 65€",
-    schedule: ["Teisipäev 17:00-18:00", "Neljapäev 17:00-18:00"],
-    coaches: ["Artemi Larionov"]
-  },
-  {
     name: "MUINASJUTU LASTEAED",
     price: "1x nädalas 35€, 2x nädalas 50€",
     schedule: [
       "Esmaspäev 15:45-16:45",
-      "Kolmapäev 15:15-16:15",
+      "Kolmapäev 15:50-16:50",
     ],
     coaches: [
       "Darja Mihhailova"
@@ -75,25 +98,33 @@ const groups = [
   },
   {
     name: "PIRITA KOSE LASTEAED",
-    price: "1x nädala 35€",
+    price: "1x nädalas 35€, 2x nädalas 50€",
     schedule: [
-      "Kolmapäev 16:15-17:00"
+      "Kolmapäev 16:15-17:15",
+      "Neljapäev 15:50-16:50"
     ],
     coaches: [
+      "Julia Õismaa",
       "Eduard Avetjan"
     ]
-  },
-  {
-    name: "SEMI-PRO",
-    price: "85€ kuus (5x nädalas)",
-    schedule: ["Tööpäeviti 16:30-18:00"],
-    coaches: ["Valentyn Kopylov"]
   },
   {
     name: "TÄISKASVANUD ALGAJAD",
     price: "1x nädalas 40€, 2x nädalas 65€",
     schedule: ["Teisipäev 19:15-20:15", "Neljapäev 19:15-20:15"],
     coaches: ["Artemi Larionov"]
+  },
+  {
+    name: "KOONDIS",
+    price: "100€ kuus (5x nädalas)",
+    schedule: [
+      "Esmaspäev 11:00-13:15",
+      "Teisipäev 11:00-13:00",
+      "Kolmapäev 11:00-13:15",
+      "Neljapäev 11:00-13:00",
+      "Reede 11:00-13:00",
+    ],
+    coaches: ["Vladimir Stepanjan"]
   },
 ];
 
@@ -112,7 +143,7 @@ export default function GroupsPage() {
                     <th className="w-1/3 py-3 pr-8">Rühm</th>
                     <th className="w-1/3 py-3 pr-8">Treener</th>
                     <th className="w-1/3 py-3 pr-8">Treeningute ajad</th>
-                    <th className="w-1/3 py-3">Hind</th>
+                    <th className="w-1/3 py-3">Hind (Kuutasu)</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-brand/20">

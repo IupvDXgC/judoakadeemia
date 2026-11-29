@@ -2,7 +2,7 @@ import Image from "next/image";
 
 export default function Home() {
   return (
-    <section id="home" className="scroll-mt-16">
+    <section id="home" className="scroll-mt-16 bg-brand/5">
       <div className="mx-auto max-w-3xl px-6 py-16">
         <div className="relative mb-8 aspect-[3/2] w-full overflow-hidden rounded-lg">
           <Image

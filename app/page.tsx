@@ -4,6 +4,7 @@ import Header from "./header";
 import Home from "./home";
 import JoinUs from "./join-us-section";
 import References from "./references";
+import Order from "./order";
 
 export default function Page() {
   return (
@@ -12,6 +13,7 @@ export default function Page() {
       <main>
         <Home />
         <About />
+        <Order />
         <Contact />
         <JoinUs />
         <References/>
